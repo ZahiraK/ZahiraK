@@ -16,9 +16,13 @@ Building clean, thoughtful software where code meets care.
 
 ## About
 
-<img align="right" src="./assets/about.jpg" alt="Fine art in a gallery" width="340">
+<img align="right" src="./assets/about.jpg" alt="Fine art in a gallery" width="300">
 
-I'm Zahira. I build websites, and I love making things that look good and that people actually enjoy using. By day I write code, by night I draw, and lately I've been studying how AI can make healthcare better.
+I'm Zahira. I build websites, and I love making things that look good and that people actually enjoy using.
+
+By day I write code, by night I draw.
+
+Lately I've been studying how AI can make healthcare better.
 
 <br clear="right">
 
