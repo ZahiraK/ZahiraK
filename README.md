@@ -20,9 +20,7 @@ Building clean, thoughtful software where code meets care.
 <tr>
 <td width="55%" valign="top">
 
-I build web apps from database to interface, and I'm now learning how AI can make healthcare smarter and more human.
-
-I care about clean code, good design, and things that actually help people.
+I'm Zahira. I build websites, and I love making things that look good and that people actually enjoy using. By day I write code, by night I draw, and lately I've been studying how AI can make healthcare better.
 
 </td>
 <td width="45%" align="center">
