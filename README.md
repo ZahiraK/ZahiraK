@@ -1,109 +1,64 @@
-# Hi there, I'm Zahira! 
-
 <div align="center">
 
-![Sparkle Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&height=50&lines=Full-Stack+Web+Developer)
+<img src="./assets/banner.jpg" alt="Two hands almost touching" width="100%">
 
-<img src="https://i.pinimg.com/originals/7c/77/3a/7c773a83d0c2546e6d6c3c9c7c7c3c7c.gif" width="200" height="200" alt="pink sparkles">
+# Hi, I'm Zahira
 
-</div>
+**Full-stack web developer**
+<br>
+Studying AI engineering for healthcare
 
-
----
-
-## 🎀 About Me
-
-```javascript
-const zahira = {
-  pronouns: "she" | "her",
-  stack: "Full Stack Developer",
-  frontend: ["JavaScript", "React", "HTML5", "CSS3", "Bootstrap"],
-  backend: ["PHP", "Laravel", "Python", "Node.js"],
-  databases: ["MySQL", "MongoDB", "SQL"],
-  tools: ["Git", "GitHub", "GitLab", "Jira", "Figma"],
-  methodologies: ["Agile", "Scrum", "UML", "OOP", "MCD/MLD"],
-  passions: ["UI/UX Design", "Drawing", "Music", "Movies", "Languages"],
-  designPhilosophy: "Making the web prettier with girly aesthetics",
-  funFact: "I speak both human languages and machine languages fluently! 🌸"
-};
-```
-
-## My Full Stack Arsenal
-
-<div align="center">
-
-### 💫 Frontend Magic
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![AJAX](https://img.shields.io/badge/AJAX-%23000000.svg?style=for-the-badge&logo=ajax&logoColor=white)
-
-### 🔮 Backend Wizardry
-![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
-
-### 🗃️ Database Sorcery
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-%23CC2927.svg?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-
-### 🛠️ Development Tools
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-%23FCA121.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-%230052CC.svg?style=for-the-badge&logo=jira&logoColor=white)
-
-### 📊 Methodologies & Design
-![UML](https://img.shields.io/badge/UML-%23E44D26.svg?style=for-the-badge&logo=uml&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile-%230175C2.svg?style=for-the-badge&logo=agile&logoColor=white)
-![Scrum](https://img.shields.io/badge/Scrum-%230078D7.svg?style=for-the-badge&logo=scrum&logoColor=white)
-![OOP](https://img.shields.io/badge/OOP-%23000000.svg?style=for-the-badge&logo=oop&logoColor=white)
-
-</div>
-
-## Beyond Code
-
-<div align="center">
-
-When I'm not crafting beautiful web experiences, you can find me:
-
-🎨 **Drawing** and creating digital art  
-🎵 **Listening to music** across all genres  
-🎬 **Watching movies & series** for inspiration  
-🌍 **Learning languages** - both human and programming!  
-💖 **Designing** new UI concepts with feminine aesthetics
-
-</div>
-
-## 📬 Let's Connect!
-
-<div align="center">
-
-💌 **Feel free to reach out - I love meeting fellow developers and creative minds!**
-
-![Sparkle](https://img.shields.io/badge/✨-Let's%20Create%20Something%20Beautiful-ff69b4?style=for-the-badge)
-
-<img src="https://i.pinimg.com/originals/89/1c/3c/891c3c8e1f9f0e6c8e6e6e6e6e6e6e6e.gif" width="100" height="100" alt="pink heart animation">
+Building clean, thoughtful software where code meets care.
 
 </div>
 
 ---
 
+## About
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+I build web apps from database to interface, and I'm now learning how AI can make healthcare smarter and more human.
+
+I care about clean code, good design, and things that actually help people.
+
+</td>
+<td width="45%" align="center">
+
+<img src="./assets/about.jpg" alt="Anatomical fine art illustration" width="100%">
+
+</td>
+</tr>
+</table>
+
+## Stack
+
 <div align="center">
 
-### 💖 Thanks for visiting my profile! 
-**May your code be as beautiful as your design dreams! 🌸**
-
-![Footer](https://img.shields.io/badge/🎀-Stay%20Awesome%20%26%20Keep%20Coding-ff69b4?style=for-the-badge)
-
-<img src="https://i.pinimg.com/originals/7c/77/3a/7c773a83d0c2546e6d6c3c9c7c7c3c7c.gif" width="80" height="80" alt="pink sparkle">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,php,laravel,nodejs,python,c,mysql,mongodb,git,github,gitlab,figma&perline=9&theme=dark" alt="Tech stack">
 
 </div>
 
----
+<!-- TODO: add the AI tools you use (e.g. pytorch, tensorflow, scikitlearn) to the list above -->
 
-*Remember: In a world full of minimalistic designs, be the pink gradient that stands out!*
+## Stats
+
+<div align="center">
+
+<!-- TODO: replace YOUR_USERNAME -->
+<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&hide_border=true&background=0D1117">
+
+</div>
+
+## Connect
+
+<div align="center">
+
+<!-- TODO: add your real links -->
+<a href="https://github.com/YOUR_USERNAME"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub"></a>
+<a href="https://linkedin.com/in/your-link"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn"></a>
+<a href="mailto:your@email.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email"></a>
+
+</div>
