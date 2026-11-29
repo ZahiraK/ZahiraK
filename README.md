@@ -18,12 +18,12 @@ Building clean, thoughtful software where code meets care.
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="58%" valign="middle">
 
 I'm Zahira. I build websites, and I love making things that look good and that people actually enjoy using. By day I write code, by night I draw, and lately I've been studying how AI can make healthcare better.
 
 </td>
-<td width="45%" align="center">
+<td width="42%" align="center" valign="middle">
 
 <img src="./assets/about.jpg" alt="Anatomical fine art illustration" width="100%">
 
